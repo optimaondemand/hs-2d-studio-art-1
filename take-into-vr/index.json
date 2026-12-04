@@ -1,8 +1,454 @@
 {
  "version": 1,
  "module": "2-D Studio Art 1",
- "made": "2026-11-12",
+ "made": "2026-12-04",
  "lessons": [
+  {
+   "page": "unit-01-lesson.html",
+   "heading": "Unit 1",
+   "title": "2-D Studio Art — Unit 1: The Elements of Art",
+   "folder": "Unit 01 - The Elements of Art",
+   "combined": {
+    "path": "Unit 01 - The Elements of Art/Unit 1 - all cards.pdf",
+    "bytes": 472212
+   },
+   "files": [
+    {
+     "path": "Unit 01 - The Elements of Art/2-D Studio Art Unit 1 The Elements of Ar/01 - The Bedroom.pdf",
+     "thumb": "thumbs/Unit 01 - The Elements of Art/2-D Studio Art Unit 1 The Elements of Ar/01 - The Bedroom.jpg",
+     "activity": "2-D Studio Art — Unit 1: The Elements of Art",
+     "label": "The Bedroom",
+     "bytes": 472212
+    }
+   ]
+  },
+  {
+   "page": "unit-02-lesson.html",
+   "heading": "Unit 2",
+   "title": "2-D Studio Art — Unit 2: Prehistoric Cave Art and the Power of Line",
+   "folder": "Unit 02 - Prehistoric Cave Art & the Power of Line",
+   "combined": {
+    "path": "Unit 02 - Prehistoric Cave Art & the Power of Line/Unit 2 - all cards.pdf",
+    "bytes": 2373754
+   },
+   "files": [
+    {
+     "path": "Unit 02 - Prehistoric Cave Art & the Power of Line/2-D Studio Art Unit 2 Prehistoric Cave A/01 - Bison.pdf",
+     "thumb": "thumbs/Unit 02 - Prehistoric Cave Art & the Power of Line/2-D Studio Art Unit 2 Prehistoric Cave A/01 - Bison.jpg",
+     "activity": "2-D Studio Art — Unit 2: Prehistoric Cave Art and the Power of Line",
+     "label": "Bison",
+     "bytes": 210944
+    },
+    {
+     "path": "Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/01 - Lascaux Caves (Axial Gallery) Chinese Horse.pdf",
+     "thumb": "thumbs/Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/01 - Lascaux Caves (Axial Gallery) Chinese Horse.jpg",
+     "activity": "More works to study",
+     "label": "Lascaux Caves (Axial Gallery): Chinese Horse",
+     "bytes": 207037
+    },
+    {
+     "path": "Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/02 - Altamira Caves Bison.pdf",
+     "thumb": "thumbs/Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/02 - Altamira Caves Bison.jpg",
+     "activity": "More works to study",
+     "label": "Altamira Caves: Bison",
+     "bytes": 216835
+    },
+    {
+     "path": "Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/03 - Cosquer Cave Horse Engraved on the Wall.pdf",
+     "thumb": "thumbs/Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/03 - Cosquer Cave Horse Engraved on the Wall.jpg",
+     "activity": "More works to study",
+     "label": "Cosquer Cave: Horse Engraved on the Wall",
+     "bytes": 360798
+    },
+    {
+     "path": "Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/04 - Chauvet Reindeer with Stiff Legs (detail).pdf",
+     "thumb": "thumbs/Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/04 - Chauvet Reindeer with Stiff Legs (detail).jpg",
+     "activity": "More works to study",
+     "label": "Chauvet: Reindeer with Stiff Legs (detail)",
+     "bytes": 343755
+    },
+    {
+     "path": "Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/05 - Altamira Cave Bison.pdf",
+     "thumb": "thumbs/Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/05 - Altamira Cave Bison.jpg",
+     "activity": "More works to study",
+     "label": "Altamira Cave: Bison",
+     "bytes": 222664
+    },
+    {
+     "path": "Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/06 - Las Cuevas de Altamira, Polychrome Chamber Running Deer.pdf",
+     "thumb": "thumbs/Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/06 - Las Cuevas de Altamira, Polychrome Chamber Running Deer.jpg",
+     "activity": "More works to study",
+     "label": "Las Cuevas de Altamira, Polychrome Chamber: Running Deer",
+     "bytes": 201752
+    },
+    {
+     "path": "Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/07 - Lascaux Axial Gallery (right wall), Ibex and Small Horses.pdf",
+     "thumb": "thumbs/Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/07 - Lascaux Axial Gallery (right wall), Ibex and Small Horses.jpg",
+     "activity": "More works to study",
+     "label": "Lascaux: Axial Gallery (right wall), Ibex and Small Horses",
+     "bytes": 281863
+    },
+    {
+     "path": "Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/08 - Lascaux Caves Bison Molting.pdf",
+     "thumb": "thumbs/Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/08 - Lascaux Caves Bison Molting.jpg",
+     "activity": "More works to study",
+     "label": "Lascaux Caves: Bison Molting",
+     "bytes": 162625
+    },
+    {
+     "path": "Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/09 - Lascaux Wall with Bull (detail).pdf",
+     "thumb": "thumbs/Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/09 - Lascaux Wall with Bull (detail).jpg",
+     "activity": "More works to study",
+     "label": "Lascaux: Wall with Bull (detail)",
+     "bytes": 178443
+    },
+    {
+     "path": "Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/10 - Contour Line A line that traces the edge of a form. It says where the.pdf",
+     "thumb": "thumbs/Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/10 - Contour Line A line that traces the edge of a form. It says where the.jpg",
+     "activity": "More works to study",
+     "label": "Contour Line A line that traces the edge of a form. It says where the object stops and the air begins. The backbone of this unit. Photo: Ryan Hagerty",
+     "bytes": 83220
+    },
+    {
+     "path": "Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/11 - The Horse in Motion.pdf",
+     "thumb": "thumbs/Unit 02 - Prehistoric Cave Art & the Power of Line/More works to study/11 - The Horse in Motion.jpg",
+     "activity": "More works to study",
+     "label": "The Horse in Motion",
+     "bytes": 76617
+    }
+   ]
+  },
+  {
+   "page": "unit-03-lesson.html",
+   "heading": "Unit 3",
+   "title": "2-D Studio Art — Unit 3: Islamic Art — Pattern, Balance & Symmetry",
+   "folder": "Unit 03 - Islamic Art Pattern, Balance & Symmetry",
+   "combined": {
+    "path": "Unit 03 - Islamic Art Pattern, Balance & Symmetry/Unit 3 - all cards.pdf",
+    "bytes": 2607463
+   },
+   "files": [
+    {
+     "path": "Unit 03 - Islamic Art Pattern, Balance & Symmetry/2-D Studio Art Unit 3 Islamic Art Patter/01 - Tile with 'Saz' Leaf Design.pdf",
+     "thumb": "thumbs/Unit 03 - Islamic Art Pattern, Balance & Symmetry/2-D Studio Art Unit 3 Islamic Art Patter/01 - Tile with 'Saz' Leaf Design.jpg",
+     "activity": "2-D Studio Art — Unit 3: Islamic Art — Pattern, Balance & Symmetry",
+     "label": "Tile with 'Saz' Leaf Design",
+     "bytes": 423835
+    },
+    {
+     "path": "Unit 03 - Islamic Art Pattern, Balance & Symmetry/More works to study/01 - Prayer Niche (Mihrab).pdf",
+     "thumb": "thumbs/Unit 03 - Islamic Art Pattern, Balance & Symmetry/More works to study/01 - Prayer Niche (Mihrab).jpg",
+     "activity": "More works to study",
+     "label": "Prayer Niche (Mihrab)",
+     "bytes": 531821
+    },
+    {
+     "path": "Unit 03 - Islamic Art Pattern, Balance & Symmetry/More works to study/02 - Ceramic Tiles, Mosaic.pdf",
+     "thumb": "thumbs/Unit 03 - Islamic Art Pattern, Balance & Symmetry/More works to study/02 - Ceramic Tiles, Mosaic.jpg",
+     "activity": "More works to study",
+     "label": "Ceramic Tiles, Mosaic",
+     "bytes": 225612
+    },
+    {
+     "path": "Unit 03 - Islamic Art Pattern, Balance & Symmetry/More works to study/03 - Imamzadeh Darb-i Islam Ceramic Tiles.pdf",
+     "thumb": "thumbs/Unit 03 - Islamic Art Pattern, Balance & Symmetry/More works to study/03 - Imamzadeh Darb-i Islam Ceramic Tiles.jpg",
+     "activity": "More works to study",
+     "label": "Imamzadeh Darb-i Islam: Ceramic Tiles",
+     "bytes": 254970
+    },
+    {
+     "path": "Unit 03 - Islamic Art Pattern, Balance & Symmetry/More works to study/04 - Rabat Mosque Ceramic Tiles.pdf",
+     "thumb": "thumbs/Unit 03 - Islamic Art Pattern, Balance & Symmetry/More works to study/04 - Rabat Mosque Ceramic Tiles.jpg",
+     "activity": "More works to study",
+     "label": "Rabat Mosque: Ceramic Tiles",
+     "bytes": 198526
+    },
+    {
+     "path": "Unit 03 - Islamic Art Pattern, Balance & Symmetry/More works to study/05 - Ceramic Tiles, Mosaic.pdf",
+     "thumb": "thumbs/Unit 03 - Islamic Art Pattern, Balance & Symmetry/More works to study/05 - Ceramic Tiles, Mosaic.jpg",
+     "activity": "More works to study",
+     "label": "Ceramic Tiles, Mosaic",
+     "bytes": 167968
+    },
+    {
+     "path": "Unit 03 - Islamic Art Pattern, Balance & Symmetry/More works to study/06 - Bukhara Madrasas Ceramic Tiles.pdf",
+     "thumb": "thumbs/Unit 03 - Islamic Art Pattern, Balance & Symmetry/More works to study/06 - Bukhara Madrasas Ceramic Tiles.jpg",
+     "activity": "More works to study",
+     "label": "Bukhara Madrasas: Ceramic Tiles",
+     "bytes": 253052
+    },
+    {
+     "path": "Unit 03 - Islamic Art Pattern, Balance & Symmetry/The hidden grid where the stars come fro/01 - Geometric and arabesque wall ornament.pdf",
+     "thumb": "thumbs/Unit 03 - Islamic Art Pattern, Balance & Symmetry/The hidden grid where the stars come fro/01 - Geometric and arabesque wall ornament.jpg",
+     "activity": "The hidden grid: where the stars come from",
+     "label": "Geometric and arabesque wall ornament",
+     "bytes": 660603
+    }
+   ]
+  },
+  {
+   "page": "unit-04-lesson.html",
+   "heading": "Unit 4",
+   "title": "2-D Studio Art — Unit 4: Leonardo da Vinci and the Power of Value",
+   "folder": "Unit 04 - Leonardo da Vinci and the Power of Value",
+   "combined": {
+    "path": "Unit 04 - Leonardo da Vinci and the Power of Value/Unit 4 - all cards.pdf",
+    "bytes": 1490824
+   },
+   "files": [
+    {
+     "path": "Unit 04 - Leonardo da Vinci and the Power of Value/2-D Studio Art Unit 4 Leonardo da Vinci/01 - Landscape drawing of the Arno Valley.pdf",
+     "thumb": "thumbs/Unit 04 - Leonardo da Vinci and the Power of Value/2-D Studio Art Unit 4 Leonardo da Vinci/01 - Landscape drawing of the Arno Valley.jpg",
+     "activity": "2-D Studio Art — Unit 4: Leonardo da Vinci and the Power of Value",
+     "label": "Landscape drawing of the Arno Valley",
+     "bytes": 191143
+    },
+    {
+     "path": "Unit 04 - Leonardo da Vinci and the Power of Value/More works to study/01 - Last Supper Study for the Head of James Major.pdf",
+     "thumb": "thumbs/Unit 04 - Leonardo da Vinci and the Power of Value/More works to study/01 - Last Supper Study for the Head of James Major.jpg",
+     "activity": "More works to study",
+     "label": "Last Supper: Study for the Head of James Major",
+     "bytes": 201237
+    },
+    {
+     "path": "Unit 04 - Leonardo da Vinci and the Power of Value/More works to study/02 - Head of Saint Anne.pdf",
+     "thumb": "thumbs/Unit 04 - Leonardo da Vinci and the Power of Value/More works to study/02 - Head of Saint Anne.jpg",
+     "activity": "More works to study",
+     "label": "Head of Saint Anne",
+     "bytes": 180766
+    },
+    {
+     "path": "Unit 04 - Leonardo da Vinci and the Power of Value/More works to study/03 - Study for the Heads of Two Warriors for The Battle of Anghiari.pdf",
+     "thumb": "thumbs/Unit 04 - Leonardo da Vinci and the Power of Value/More works to study/03 - Study for the Heads of Two Warriors for The Battle of Anghiari.jpg",
+     "activity": "More works to study",
+     "label": "Study for the Heads of Two Warriors for \"The Battle of Anghiari\"",
+     "bytes": 227537
+    },
+    {
+     "path": "Unit 04 - Leonardo da Vinci and the Power of Value/More works to study/04 - Study of a Left Arm.pdf",
+     "thumb": "thumbs/Unit 04 - Leonardo da Vinci and the Power of Value/More works to study/04 - Study of a Left Arm.jpg",
+     "activity": "More works to study",
+     "label": "Study of a Left Arm",
+     "bytes": 168183
+    },
+    {
+     "path": "Unit 04 - Leonardo da Vinci and the Power of Value/More works to study/05 - Laughing Man with Bushy Hair in Bust-Length Profile.pdf",
+     "thumb": "thumbs/Unit 04 - Leonardo da Vinci and the Power of Value/More works to study/05 - Laughing Man with Bushy Hair in Bust-Length Profile.jpg",
+     "activity": "More works to study",
+     "label": "Laughing Man with Bushy Hair in Bust-Length Profile",
+     "bytes": 156343
+    },
+    {
+     "path": "Unit 04 - Leonardo da Vinci and the Power of Value/More works to study/06 - Engraving (copper), Emblem VIII.pdf",
+     "thumb": "thumbs/Unit 04 - Leonardo da Vinci and the Power of Value/More works to study/06 - Engraving (copper), Emblem VIII.jpg",
+     "activity": "More works to study",
+     "label": "Engraving (copper), Emblem VIII",
+     "bytes": 309288
+    },
+    {
+     "path": "Unit 04 - Leonardo da Vinci and the Power of Value/Chiaroscuro modeling form with light and/01 - Study of a head.pdf",
+     "thumb": "thumbs/Unit 04 - Leonardo da Vinci and the Power of Value/Chiaroscuro modeling form with light and/01 - Study of a head.jpg",
+     "activity": "Chiaroscuro: modeling form with light and dark",
+     "label": "Study of a head",
+     "bytes": 167881
+    }
+   ]
+  },
+  {
+   "page": "unit-06-lesson.html",
+   "heading": "Unit 6",
+   "title": "2-D Studio Art — Unit 6: Henri Matisse and the Art of Shape",
+   "folder": "Unit 06 - Henri Matisse and the Art of Shape",
+   "combined": {
+    "path": "Unit 06 - Henri Matisse and the Art of Shape/Unit 6 - all cards.pdf",
+    "bytes": 737154
+   },
+   "files": [
+    {
+     "path": "Unit 06 - Henri Matisse and the Art of Shape/2-D Studio Art Unit 6 Henri Matisse and/01 - Memory of Oceania.pdf",
+     "thumb": "thumbs/Unit 06 - Henri Matisse and the Art of Shape/2-D Studio Art Unit 6 Henri Matisse and/01 - Memory of Oceania.jpg",
+     "activity": "2-D Studio Art — Unit 6: Henri Matisse and the Art of Shape",
+     "label": "Memory of Oceania",
+     "bytes": 131876
+    },
+    {
+     "path": "Unit 06 - Henri Matisse and the Art of Shape/More works to study/01 - The Swimming Pool panel (h), one of four.pdf",
+     "thumb": "thumbs/Unit 06 - Henri Matisse and the Art of Shape/More works to study/01 - The Swimming Pool panel (h), one of four.jpg",
+     "activity": "More works to study",
+     "label": "The Swimming Pool: panel (h), one of four",
+     "bytes": 114058
+    },
+    {
+     "path": "Unit 06 - Henri Matisse and the Art of Shape/More works to study/02 - La Japonaise Woman beside the Water.pdf",
+     "thumb": "thumbs/Unit 06 - Henri Matisse and the Art of Shape/More works to study/02 - La Japonaise Woman beside the Water.jpg",
+     "activity": "More works to study",
+     "label": "La Japonaise: Woman beside the Water",
+     "bytes": 274859
+    },
+    {
+     "path": "Unit 06 - Henri Matisse and the Art of Shape/More works to study/03 - Landscape at Collioure.pdf",
+     "thumb": "thumbs/Unit 06 - Henri Matisse and the Art of Shape/More works to study/03 - Landscape at Collioure.jpg",
+     "activity": "More works to study",
+     "label": "Landscape at Collioure",
+     "bytes": 263783
+    }
+   ]
+  },
+  {
+   "page": "unit-07-lesson.html",
+   "heading": "Unit 7",
+   "title": "2-D Studio Art — Unit 7: Van Gogh and the Texture of Paint",
+   "folder": "Unit 07 - Van Gogh and the Texture of Paint",
+   "combined": {
+    "path": "Unit 07 - Van Gogh and the Texture of Paint/Unit 7 - all cards.pdf",
+    "bytes": 1599299
+   },
+   "files": [
+    {
+     "path": "Unit 07 - Van Gogh and the Texture of Paint/More works to study/01 - Wheatfield with Crows.pdf",
+     "thumb": "thumbs/Unit 07 - Van Gogh and the Texture of Paint/More works to study/01 - Wheatfield with Crows.jpg",
+     "activity": "More works to study",
+     "label": "Wheatfield with Crows",
+     "bytes": 190897
+    },
+    {
+     "path": "Unit 07 - Van Gogh and the Texture of Paint/More works to study/02 - Garden of the Asylum in Saint-Remy.pdf",
+     "thumb": "thumbs/Unit 07 - Van Gogh and the Texture of Paint/More works to study/02 - Garden of the Asylum in Saint-Remy.jpg",
+     "activity": "More works to study",
+     "label": "Garden of the Asylum in Saint-Remy",
+     "bytes": 294382
+    },
+    {
+     "path": "Unit 07 - Van Gogh and the Texture of Paint/More works to study/03 - Harvest.pdf",
+     "thumb": "thumbs/Unit 07 - Van Gogh and the Texture of Paint/More works to study/03 - Harvest.jpg",
+     "activity": "More works to study",
+     "label": "Harvest",
+     "bytes": 268799
+    },
+    {
+     "path": "Unit 07 - Van Gogh and the Texture of Paint/More works to study/04 - The Sower.pdf",
+     "thumb": "thumbs/Unit 07 - Van Gogh and the Texture of Paint/More works to study/04 - The Sower.jpg",
+     "activity": "More works to study",
+     "label": "The Sower",
+     "bytes": 287503
+    },
+    {
+     "path": "Unit 07 - Van Gogh and the Texture of Paint/More works to study/05 - Caf Terrace at Night.pdf",
+     "thumb": "thumbs/Unit 07 - Van Gogh and the Texture of Paint/More works to study/05 - Caf Terrace at Night.jpg",
+     "activity": "More works to study",
+     "label": "Café Terrace at Night",
+     "bytes": 622267
+    }
+   ]
+  },
+  {
+   "page": "unit-08-lesson.html",
+   "heading": "Unit 8",
+   "title": "2-D Studio Art — Unit 8: Greek Sculpture and the Illusion of Form",
+   "folder": "Unit 08 - Greek Sculpture and the Illusion of Form",
+   "combined": {
+    "path": "Unit 08 - Greek Sculpture and the Illusion of Form/Unit 8 - all cards.pdf",
+    "bytes": 671101
+   },
+   "files": [
+    {
+     "path": "Unit 08 - Greek Sculpture and the Illusion of Form/2-D Studio Art Unit 8 Greek Sculpture an/01 - Marble statue of a kouros (youth). Greek.pdf",
+     "thumb": "thumbs/Unit 08 - Greek Sculpture and the Illusion of Form/2-D Studio Art Unit 8 Greek Sculpture an/01 - Marble statue of a kouros (youth). Greek.jpg",
+     "activity": "2-D Studio Art — Unit 8: Greek Sculpture and the Illusion of Form",
+     "label": "Marble statue of a kouros (youth). Greek",
+     "bytes": 224124
+    },
+    {
+     "path": "Unit 08 - Greek Sculpture and the Illusion of Form/More works to study/01 - Marble Statue of a Kouros (Youth).pdf",
+     "thumb": "thumbs/Unit 08 - Greek Sculpture and the Illusion of Form/More works to study/01 - Marble Statue of a Kouros (Youth).jpg",
+     "activity": "More works to study",
+     "label": "Marble Statue of a Kouros (Youth)",
+     "bytes": 87481
+    },
+    {
+     "path": "Unit 08 - Greek Sculpture and the Illusion of Form/More works to study/02 - Laocoon and His Sons.pdf",
+     "thumb": "thumbs/Unit 08 - Greek Sculpture and the Illusion of Form/More works to study/02 - Laocoon and His Sons.jpg",
+     "activity": "More works to study",
+     "label": "Laocoon and His Sons",
+     "bytes": 115015
+    },
+    {
+     "path": "Unit 08 - Greek Sculpture and the Illusion of Form/More works to study/03 - Head of a Kouros (Youth).pdf",
+     "thumb": "thumbs/Unit 08 - Greek Sculpture and the Illusion of Form/More works to study/03 - Head of a Kouros (Youth).jpg",
+     "activity": "More works to study",
+     "label": "Head of a Kouros (Youth)",
+     "bytes": 150311
+    },
+    {
+     "path": "Unit 08 - Greek Sculpture and the Illusion of Form/More works to study/04 - Tanagra Figurine of Kore Standing.pdf",
+     "thumb": "thumbs/Unit 08 - Greek Sculpture and the Illusion of Form/More works to study/04 - Tanagra Figurine of Kore Standing.jpg",
+     "activity": "More works to study",
+     "label": "Tanagra Figurine of Kore Standing",
+     "bytes": 82772
+    },
+    {
+     "path": "Unit 08 - Greek Sculpture and the Illusion of Form/More works to study/05 - Female Statuette, Aphrodite ().pdf",
+     "thumb": "thumbs/Unit 08 - Greek Sculpture and the Illusion of Form/More works to study/05 - Female Statuette, Aphrodite ().jpg",
+     "activity": "More works to study",
+     "label": "Female Statuette, Aphrodite (?)",
+     "bytes": 92579
+    }
+   ]
+  },
+  {
+   "page": "unit-09-lesson.html",
+   "heading": "Unit 9",
+   "title": "2-D Studio Art — Unit 9: Notan, The Space Between",
+   "folder": "Unit 09 - Notan The Space Between",
+   "combined": {
+    "path": "Unit 09 - Notan The Space Between/Unit 9 - all cards.pdf",
+    "bytes": 1318100
+   },
+   "files": [
+    {
+     "path": "Unit 09 - Notan The Space Between/2-D Studio Art Unit 9 Notan, The Space B/01 - Under the Wave off Kanagawa (The Great Wave).pdf",
+     "thumb": "thumbs/Unit 09 - Notan The Space Between/2-D Studio Art Unit 9 Notan, The Space B/01 - Under the Wave off Kanagawa (The Great Wave).jpg",
+     "activity": "2-D Studio Art — Unit 9: Notan, The Space Between",
+     "label": "Under the Wave off Kanagawa (The Great Wave)",
+     "bytes": 716001
+    },
+    {
+     "path": "Unit 09 - Notan The Space Between/More works to study/01 - Furoshiki.pdf",
+     "thumb": "thumbs/Unit 09 - Notan The Space Between/More works to study/01 - Furoshiki.jpg",
+     "activity": "More works to study",
+     "label": "Furoshiki",
+     "bytes": 138612
+    },
+    {
+     "path": "Unit 09 - Notan The Space Between/More works to study/02 - Cloth.pdf",
+     "thumb": "thumbs/Unit 09 - Notan The Space Between/More works to study/02 - Cloth.jpg",
+     "activity": "More works to study",
+     "label": "Cloth",
+     "bytes": 188006
+    },
+    {
+     "path": "Unit 09 - Notan The Space Between/More works to study/03 - Ying Yang.pdf",
+     "thumb": "thumbs/Unit 09 - Notan The Space Between/More works to study/03 - Ying Yang.jpg",
+     "activity": "More works to study",
+     "label": "Ying Yang",
+     "bytes": 106367
+    },
+    {
+     "path": "Unit 09 - Notan The Space Between/More works to study/04 - Hong Kong, Ying Yang Restaurant.pdf",
+     "thumb": "thumbs/Unit 09 - Notan The Space Between/More works to study/04 - Hong Kong, Ying Yang Restaurant.jpg",
+     "activity": "More works to study",
+     "label": "Hong Kong, Ying Yang Restaurant",
+     "bytes": 116065
+    },
+    {
+     "path": "Unit 09 - Notan The Space Between/Notan is not only for paper pattern in J/01 - Kosode (robe). Japan.pdf",
+     "thumb": "thumbs/Unit 09 - Notan The Space Between/Notan is not only for paper pattern in J/01 - Kosode (robe). Japan.jpg",
+     "activity": "Notan is not only for paper: pattern in Japanese textiles",
+     "label": "Kosode (robe). Japan",
+     "bytes": 131269
+    }
+   ]
+  },
   {
    "page": "unit-10-lesson.html",
    "heading": "Module 10",
@@ -96,6 +542,491 @@
      "activity": "Module 10.02 VR/Critique: Monochromatic Gallery Critique",
      "label": "Nocturne in Black and Gold: The Falling Rocket",
      "bytes": 298088
+    }
+   ]
+  },
+  {
+   "page": "unit-11-lesson.html",
+   "heading": "Module 11",
+   "title": "2-D Studio Art — Module 11: The Color Wheel",
+   "folder": "Module 11 - The Color Wheel",
+   "combined": {
+    "path": "Module 11 - The Color Wheel/Module 11 - all cards.pdf",
+    "bytes": 3161156
+   },
+   "files": [
+    {
+     "path": "Module 11 - The Color Wheel/2-D Studio Art Module 11 The Color Wheel/01 - A Sunday on La Grande Jatte 1884.pdf",
+     "thumb": "thumbs/Module 11 - The Color Wheel/2-D Studio Art Module 11 The Color Wheel/01 - A Sunday on La Grande Jatte 1884.jpg",
+     "activity": "2-D Studio Art — Module 11: The Color Wheel",
+     "label": "A Sunday on La Grande Jatte — 1884",
+     "bytes": 443988
+    },
+    {
+     "path": "Module 11 - The Color Wheel/More works to study/01 - Fourteen Sunflowers.pdf",
+     "thumb": "thumbs/Module 11 - The Color Wheel/More works to study/01 - Fourteen Sunflowers.jpg",
+     "activity": "More works to study",
+     "label": "Fourteen Sunflowers",
+     "bytes": 414979
+    },
+    {
+     "path": "Module 11 - The Color Wheel/More works to study/02 - Composition No. II, with Red and Blue.pdf",
+     "thumb": "thumbs/Module 11 - The Color Wheel/More works to study/02 - Composition No. II, with Red and Blue.jpg",
+     "activity": "More works to study",
+     "label": "Composition No. II, with Red and Blue",
+     "bytes": 74959
+    },
+    {
+     "path": "Module 11 - The Color Wheel/More works to study/03 - Composition with Yellow, Blue, Black and Light Blue.pdf",
+     "thumb": "thumbs/Module 11 - The Color Wheel/More works to study/03 - Composition with Yellow, Blue, Black and Light Blue.jpg",
+     "activity": "More works to study",
+     "label": "Composition with Yellow, Blue, Black and Light Blue",
+     "bytes": 108266
+    },
+    {
+     "path": "Module 11 - The Color Wheel/More works to study/04 - Railroad Bridge, Argenteuil.pdf",
+     "thumb": "thumbs/Module 11 - The Color Wheel/More works to study/04 - Railroad Bridge, Argenteuil.jpg",
+     "activity": "More works to study",
+     "label": "Railroad Bridge, Argenteuil",
+     "bytes": 179482
+    },
+    {
+     "path": "Module 11 - The Color Wheel/More works to study/05 - Impression Sunrise.pdf",
+     "thumb": "thumbs/Module 11 - The Color Wheel/More works to study/05 - Impression Sunrise.jpg",
+     "activity": "More works to study",
+     "label": "Impression: Sunrise",
+     "bytes": 173917
+    },
+    {
+     "path": "Module 11 - The Color Wheel/More works to study/06 - Water Lilies and Japanese Bridge.pdf",
+     "thumb": "thumbs/Module 11 - The Color Wheel/More works to study/06 - Water Lilies and Japanese Bridge.jpg",
+     "activity": "More works to study",
+     "label": "Water Lilies and Japanese Bridge",
+     "bytes": 579536
+    },
+    {
+     "path": "Module 11 - The Color Wheel/More works to study/07 - The Starry Night.pdf",
+     "thumb": "thumbs/Module 11 - The Color Wheel/More works to study/07 - The Starry Night.jpg",
+     "activity": "More works to study",
+     "label": "The Starry Night",
+     "bytes": 267366
+    },
+    {
+     "path": "Module 11 - The Color Wheel/Color relationships/01 - Piet Mondrian (Dutch.pdf",
+     "thumb": "thumbs/Module 11 - The Color Wheel/Color relationships/01 - Piet Mondrian (Dutch.jpg",
+     "activity": "Color relationships",
+     "label": "Piet Mondrian (Dutch",
+     "bytes": 84848
+    },
+    {
+     "path": "Module 11 - The Color Wheel/Color relationships/02 - Water Lilies.pdf",
+     "thumb": "thumbs/Module 11 - The Color Wheel/Color relationships/02 - Water Lilies.jpg",
+     "activity": "Color relationships",
+     "label": "Water Lilies",
+     "bytes": 182167
+    },
+    {
+     "path": "Module 11 - The Color Wheel/Module 11.02 VRCritique Color and Pointi/01 - View of the Seine at Herblay.pdf",
+     "thumb": "thumbs/Module 11 - The Color Wheel/Module 11.02 VRCritique Color and Pointi/01 - View of the Seine at Herblay.jpg",
+     "activity": "Module 11.02 VR/Critique: Color and Pointillism Gallery Critique",
+     "label": "View of the Seine at Herblay",
+     "bytes": 437900
+    },
+    {
+     "path": "Module 11 - The Color Wheel/Module 11.02 VRCritique Color and Pointi/02 - Terrace of a Cafe at Night (Place du Forum).pdf",
+     "thumb": "thumbs/Module 11 - The Color Wheel/Module 11.02 VRCritique Color and Pointi/02 - Terrace of a Cafe at Night (Place du Forum).jpg",
+     "activity": "Module 11.02 VR/Critique: Color and Pointillism Gallery Critique",
+     "label": "Terrace of a Cafe at Night (Place du Forum)",
+     "bytes": 389274
+    }
+   ]
+  },
+  {
+   "page": "unit-12-lesson.html",
+   "heading": "Module 12",
+   "title": "2-D Studio Art — Module 12: Aaron Douglas and the Harlem Renaissance",
+   "folder": "Module 12 - Aaron Douglas and the Harlem Renaissance",
+   "combined": {
+    "path": "Module 12 - Aaron Douglas and the Harlem Renaissance/Module 12 - all cards.pdf",
+    "bytes": 1768406
+   },
+   "files": [
+    {
+     "path": "Module 12 - Aaron Douglas and the Harlem Renaissance/2-D Studio Art Module 12 Aaron Douglas a/01 - Aspects of Negro Life From Slavery to Reconstruction.pdf",
+     "thumb": "thumbs/Module 12 - Aaron Douglas and the Harlem Renaissance/2-D Studio Art Module 12 Aaron Douglas a/01 - Aspects of Negro Life From Slavery to Reconstruction.jpg",
+     "activity": "2-D Studio Art — Module 12: Aaron Douglas and the Harlem Renaissance",
+     "label": "Aspects of Negro Life: From Slavery to Reconstruction",
+     "bytes": 180441
+    },
+    {
+     "path": "Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/01 - Defiance.pdf",
+     "thumb": "thumbs/Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/01 - Defiance.jpg",
+     "activity": "More works to study",
+     "label": "Defiance",
+     "bytes": 158480
+    },
+    {
+     "path": "Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/02 - Surrender.pdf",
+     "thumb": "thumbs/Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/02 - Surrender.jpg",
+     "activity": "More works to study",
+     "label": "Surrender",
+     "bytes": 133515
+    },
+    {
+     "path": "Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/03 - Bravado.pdf",
+     "thumb": "thumbs/Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/03 - Bravado.jpg",
+     "activity": "More works to study",
+     "label": "Bravado",
+     "bytes": 139319
+    },
+    {
+     "path": "Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/04 - Barcelona.pdf",
+     "thumb": "thumbs/Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/04 - Barcelona.jpg",
+     "activity": "More works to study",
+     "label": "Barcelona",
+     "bytes": 189383
+    },
+    {
+     "path": "Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/05 - Haystacks.pdf",
+     "thumb": "thumbs/Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/05 - Haystacks.jpg",
+     "activity": "More works to study",
+     "label": "Haystacks",
+     "bytes": 159123
+    },
+    {
+     "path": "Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/06 - Confrontation at the Bridge.pdf",
+     "thumb": "thumbs/Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/06 - Confrontation at the Bridge.jpg",
+     "activity": "More works to study",
+     "label": "Confrontation at the Bridge",
+     "bytes": 128338
+    },
+    {
+     "path": "Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/07 - Going to Work.pdf",
+     "thumb": "thumbs/Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/07 - Going to Work.jpg",
+     "activity": "More works to study",
+     "label": "Going to Work",
+     "bytes": 133607
+    },
+    {
+     "path": "Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/08 - Mother and Child Lullaby.pdf",
+     "thumb": "thumbs/Module 12 - Aaron Douglas and the Harlem Renaissance/More works to study/08 - Mother and Child Lullaby.jpg",
+     "activity": "More works to study",
+     "label": "Mother and Child: Lullaby",
+     "bytes": 150289
+    },
+    {
+     "path": "Module 12 - Aaron Douglas and the Harlem Renaissance/Silhouette and flat shape/01 - Into Bondage.pdf",
+     "thumb": "thumbs/Module 12 - Aaron Douglas and the Harlem Renaissance/Silhouette and flat shape/01 - Into Bondage.jpg",
+     "activity": "Silhouette and flat shape",
+     "label": "Into Bondage",
+     "bytes": 360432
+    },
+    {
+     "path": "Module 12 - Aaron Douglas and the Harlem Renaissance/Module 12.02 VRCritique Harlem Renaissan/01 - The Sleeping Gypsy.pdf",
+     "thumb": "thumbs/Module 12 - Aaron Douglas and the Harlem Renaissance/Module 12.02 VRCritique Harlem Renaissan/01 - The Sleeping Gypsy.jpg",
+     "activity": "Module 12.02 VR/Critique: Harlem Renaissance Gallery Critique",
+     "label": "The Sleeping Gypsy",
+     "bytes": 191261
+    }
+   ]
+  },
+  {
+   "page": "unit-13-lesson.html",
+   "heading": "Module 13",
+   "title": "2-D Studio Art — Module 13: Frida Kahlo and the Symbolic Self-Portrait",
+   "folder": "Module 13 - Frida Kahlo and the Symbolic Self-Portrait",
+   "combined": {
+    "path": "Module 13 - Frida Kahlo and the Symbolic Self-Portrait/Module 13 - all cards.pdf",
+    "bytes": 1992675
+   },
+   "files": [
+    {
+     "path": "Module 13 - Frida Kahlo and the Symbolic Self-Portrait/2-D Studio Art Module 13 Frida Kahlo and/01 - Self-Portrait with Cropped Hair.pdf",
+     "thumb": "thumbs/Module 13 - Frida Kahlo and the Symbolic Self-Portrait/2-D Studio Art Module 13 Frida Kahlo and/01 - Self-Portrait with Cropped Hair.jpg",
+     "activity": "2-D Studio Art — Module 13: Frida Kahlo and the Symbolic Self-Portrait",
+     "label": "Self-Portrait with Cropped Hair",
+     "bytes": 168860
+    },
+    {
+     "path": "Module 13 - Frida Kahlo and the Symbolic Self-Portrait/More works to study/01 - Self-Portrait with Monkey.pdf",
+     "thumb": "thumbs/Module 13 - Frida Kahlo and the Symbolic Self-Portrait/More works to study/01 - Self-Portrait with Monkey.jpg",
+     "activity": "More works to study",
+     "label": "Self-Portrait with Monkey",
+     "bytes": 219560
+    },
+    {
+     "path": "Module 13 - Frida Kahlo and the Symbolic Self-Portrait/More works to study/02 - Self-Portrait on the Borderline between Mexico and the United States.pdf",
+     "thumb": "thumbs/Module 13 - Frida Kahlo and the Symbolic Self-Portrait/More works to study/02 - Self-Portrait on the Borderline between Mexico and the United States.jpg",
+     "activity": "More works to study",
+     "label": "Self-Portrait on the Borderline between Mexico and the United States",
+     "bytes": 330950
+    },
+    {
+     "path": "Module 13 - Frida Kahlo and the Symbolic Self-Portrait/More works to study/03 - Self-Portrait with Loose Hair.pdf",
+     "thumb": "thumbs/Module 13 - Frida Kahlo and the Symbolic Self-Portrait/More works to study/03 - Self-Portrait with Loose Hair.jpg",
+     "activity": "More works to study",
+     "label": "Self-Portrait with Loose Hair",
+     "bytes": 267359
+    },
+    {
+     "path": "Module 13 - Frida Kahlo and the Symbolic Self-Portrait/More works to study/04 - The Accident.pdf",
+     "thumb": "thumbs/Module 13 - Frida Kahlo and the Symbolic Self-Portrait/More works to study/04 - The Accident.jpg",
+     "activity": "More works to study",
+     "label": "The Accident",
+     "bytes": 163710
+    },
+    {
+     "path": "Module 13 - Frida Kahlo and the Symbolic Self-Portrait/More works to study/05 - Viva la Vida, Watermelons.pdf",
+     "thumb": "thumbs/Module 13 - Frida Kahlo and the Symbolic Self-Portrait/More works to study/05 - Viva la Vida, Watermelons.jpg",
+     "activity": "More works to study",
+     "label": "Viva la Vida, Watermelons",
+     "bytes": 286433
+    },
+    {
+     "path": "Module 13 - Frida Kahlo and the Symbolic Self-Portrait/Emphasis building a focal point on the f/01 - Self-Portrait with Thorn Necklace and Hummingbird.pdf",
+     "thumb": "thumbs/Module 13 - Frida Kahlo and the Symbolic Self-Portrait/Emphasis building a focal point on the f/01 - Self-Portrait with Thorn Necklace and Hummingbird.jpg",
+     "activity": "Emphasis: building a focal point on the face",
+     "label": "Self-Portrait with Thorn Necklace and Hummingbird",
+     "bytes": 238666
+    },
+    {
+     "path": "Module 13 - Frida Kahlo and the Symbolic Self-Portrait/Module 13.02 VRCritique Self-Portrait +/01 - Self-Portrait in a Straw Hat.pdf",
+     "thumb": "thumbs/Module 13 - Frida Kahlo and the Symbolic Self-Portrait/Module 13.02 VRCritique Self-Portrait +/01 - Self-Portrait in a Straw Hat.jpg",
+     "activity": "Module 13.02 VR/Critique: Self-Portrait + Mexican Modernism Gallery Critique",
+     "label": "Self-Portrait in a Straw Hat",
+     "bytes": 192260
+    },
+    {
+     "path": "Module 13 - Frida Kahlo and the Symbolic Self-Portrait/Module 13.02 VRCritique Self-Portrait +/02 - Self-Portrait with Two Circles.pdf",
+     "thumb": "thumbs/Module 13 - Frida Kahlo and the Symbolic Self-Portrait/Module 13.02 VRCritique Self-Portrait +/02 - Self-Portrait with Two Circles.jpg",
+     "activity": "Module 13.02 VR/Critique: Self-Portrait + Mexican Modernism Gallery Critique",
+     "label": "Self-Portrait with Two Circles",
+     "bytes": 255184
+    }
+   ]
+  },
+  {
+   "page": "unit-14-lesson.html",
+   "heading": "Module 14",
+   "title": "2-D Studio Art — Module 14: Chuck Close and the Grid Method",
+   "folder": "Module 14 - Chuck Close and the Grid Method",
+   "combined": {
+    "path": "Module 14 - Chuck Close and the Grid Method/Module 14 - all cards.pdf",
+    "bytes": 1718612
+   },
+   "files": [
+    {
+     "path": "Module 14 - Chuck Close and the Grid Method/2-D Studio Art Module 14 Chuck Close and/01 - Big Self-Portrait.pdf",
+     "thumb": "thumbs/Module 14 - Chuck Close and the Grid Method/2-D Studio Art Module 14 Chuck Close and/01 - Big Self-Portrait.jpg",
+     "activity": "2-D Studio Art — Module 14: Chuck Close and the Grid Method",
+     "label": "Big Self-Portrait",
+     "bytes": 133828
+    },
+    {
+     "path": "Module 14 - Chuck Close and the Grid Method/More works to study/01 - Alex II.pdf",
+     "thumb": "thumbs/Module 14 - Chuck Close and the Grid Method/More works to study/01 - Alex II.jpg",
+     "activity": "More works to study",
+     "label": "Alex II",
+     "bytes": 193781
+    },
+    {
+     "path": "Module 14 - Chuck Close and the Grid Method/More works to study/02 - Emma.pdf",
+     "thumb": "thumbs/Module 14 - Chuck Close and the Grid Method/More works to study/02 - Emma.jpg",
+     "activity": "More works to study",
+     "label": "Emma",
+     "bytes": 200199
+    },
+    {
+     "path": "Module 14 - Chuck Close and the Grid Method/More works to study/03 - Self-Portrait.pdf",
+     "thumb": "thumbs/Module 14 - Chuck Close and the Grid Method/More works to study/03 - Self-Portrait.jpg",
+     "activity": "More works to study",
+     "label": "Self-Portrait",
+     "bytes": 325285
+    },
+    {
+     "path": "Module 14 - Chuck Close and the Grid Method/More works to study/04 - LucasWoodcut.pdf",
+     "thumb": "thumbs/Module 14 - Chuck Close and the Grid Method/More works to study/04 - LucasWoodcut.jpg",
+     "activity": "More works to study",
+     "label": "Lucas/Woodcut",
+     "bytes": 237321
+    },
+    {
+     "path": "Module 14 - Chuck Close and the Grid Method/The grid method/01 - Phil.pdf",
+     "thumb": "thumbs/Module 14 - Chuck Close and the Grid Method/The grid method/01 - Phil.jpg",
+     "activity": "The grid method",
+     "label": "Phil",
+     "bytes": 266186
+    },
+    {
+     "path": "Module 14 - Chuck Close and the Grid Method/Module 14.02 VRCritique Photorealism and/01 - After the Hunt.pdf",
+     "thumb": "thumbs/Module 14 - Chuck Close and the Grid Method/Module 14.02 VRCritique Photorealism and/01 - After the Hunt.jpg",
+     "activity": "Module 14.02 VR/Critique: Photorealism and Grid Gallery Critique",
+     "label": "After the Hunt",
+     "bytes": 264479
+    },
+    {
+     "path": "Module 14 - Chuck Close and the Grid Method/Module 14.02 VRCritique Photorealism and/02 - After the Hunt.pdf",
+     "thumb": "thumbs/Module 14 - Chuck Close and the Grid Method/Module 14.02 VRCritique Photorealism and/02 - After the Hunt.jpg",
+     "activity": "Module 14.02 VR/Critique: Photorealism and Grid Gallery Critique",
+     "label": "After the Hunt",
+     "bytes": 210096
+    }
+   ]
+  },
+  {
+   "page": "unit-15-lesson.html",
+   "heading": "Module 15",
+   "title": "2-D Studio Art — Module 15: Renaissance Perspective",
+   "folder": "Module 15 - Renaissance Perspective",
+   "combined": {
+    "path": "Module 15 - Renaissance Perspective/Module 15 - all cards.pdf",
+    "bytes": 3252033
+   },
+   "files": [
+    {
+     "path": "Module 15 - Renaissance Perspective/2-D Studio Art Module 15 Renaissance Per/01 - The Ideal City.pdf",
+     "thumb": "thumbs/Module 15 - Renaissance Perspective/2-D Studio Art Module 15 Renaissance Per/01 - The Ideal City.jpg",
+     "activity": "2-D Studio Art — Module 15: Renaissance Perspective",
+     "label": "The Ideal City",
+     "bytes": 273289
+    },
+    {
+     "path": "Module 15 - Renaissance Perspective/More works to study/01 - View of an Ideal City.pdf",
+     "thumb": "thumbs/Module 15 - Renaissance Perspective/More works to study/01 - View of an Ideal City.jpg",
+     "activity": "More works to study",
+     "label": "View of an Ideal City",
+     "bytes": 131205
+    },
+    {
+     "path": "Module 15 - Renaissance Perspective/More works to study/02 - School of Athens.pdf",
+     "thumb": "thumbs/Module 15 - Renaissance Perspective/More works to study/02 - School of Athens.jpg",
+     "activity": "More works to study",
+     "label": "School of Athens",
+     "bytes": 269671
+    },
+    {
+     "path": "Module 15 - Renaissance Perspective/More works to study/03 - Design for a Stage Set Depicting a Perspectival View of an Ideal City.pdf",
+     "thumb": "thumbs/Module 15 - Renaissance Perspective/More works to study/03 - Design for a Stage Set Depicting a Perspectival View of an Ideal City.jpg",
+     "activity": "More works to study",
+     "label": "Design for a Stage Set Depicting a Perspectival View of an Ideal City",
+     "bytes": 412614
+    },
+    {
+     "path": "Module 15 - Renaissance Perspective/More works to study/04 - The School of Athens.pdf",
+     "thumb": "thumbs/Module 15 - Renaissance Perspective/More works to study/04 - The School of Athens.jpg",
+     "activity": "More works to study",
+     "label": "The School of Athens",
+     "bytes": 256087
+    },
+    {
+     "path": "Module 15 - Renaissance Perspective/More works to study/05 - Two-Point Perspective.pdf",
+     "thumb": "thumbs/Module 15 - Renaissance Perspective/More works to study/05 - Two-Point Perspective.jpg",
+     "activity": "More works to study",
+     "label": "Two-Point Perspective",
+     "bytes": 70902
+    },
+    {
+     "path": "Module 15 - Renaissance Perspective/More works to study/06 - Assembly of a Cannon in a Foundry (facsimile).pdf",
+     "thumb": "thumbs/Module 15 - Renaissance Perspective/More works to study/06 - Assembly of a Cannon in a Foundry (facsimile).jpg",
+     "activity": "More works to study",
+     "label": "Assembly of a Cannon in a Foundry (facsimile)",
+     "bytes": 271361
+    },
+    {
+     "path": "Module 15 - Renaissance Perspective/More works to study/07 - Studies of Architecture.pdf",
+     "thumb": "thumbs/Module 15 - Renaissance Perspective/More works to study/07 - Studies of Architecture.jpg",
+     "activity": "More works to study",
+     "label": "Studies of Architecture",
+     "bytes": 199453
+    },
+    {
+     "path": "Module 15 - Renaissance Perspective/More works to study/08 - First Town-House, Boston.pdf",
+     "thumb": "thumbs/Module 15 - Renaissance Perspective/More works to study/08 - First Town-House, Boston.jpg",
+     "activity": "More works to study",
+     "label": "First Town-House, Boston",
+     "bytes": 241885
+    },
+    {
+     "path": "Module 15 - Renaissance Perspective/More works to study/09 - The Last Supper by Leonardo da Vinci, Milan.pdf",
+     "thumb": "thumbs/Module 15 - Renaissance Perspective/More works to study/09 - The Last Supper by Leonardo da Vinci, Milan.jpg",
+     "activity": "More works to study",
+     "label": "The \"Last Supper\" by Leonardo da Vinci, Milan",
+     "bytes": 201013
+    },
+    {
+     "path": "Module 15 - Renaissance Perspective/The horizon line and the vanishing point/01 - Adoration of the Magi.pdf",
+     "thumb": "thumbs/Module 15 - Renaissance Perspective/The horizon line and the vanishing point/01 - Adoration of the Magi.jpg",
+     "activity": "The horizon line and the vanishing point",
+     "label": "Adoration of the Magi",
+     "bytes": 139631
+    },
+    {
+     "path": "Module 15 - Renaissance Perspective/Module 15.02 VRCritique Renaissance Pers/01 - Holy Trinity.pdf",
+     "thumb": "thumbs/Module 15 - Renaissance Perspective/Module 15.02 VRCritique Renaissance Pers/01 - Holy Trinity.jpg",
+     "activity": "Module 15.02 VR/Critique: Renaissance Perspective Gallery",
+     "label": "Holy Trinity",
+     "bytes": 214387
+    },
+    {
+     "path": "Module 15 - Renaissance Perspective/Module 15.02 VRCritique Renaissance Pers/02 - Delivery of the Keys.pdf",
+     "thumb": "thumbs/Module 15 - Renaissance Perspective/Module 15.02 VRCritique Renaissance Pers/02 - Delivery of the Keys.jpg",
+     "activity": "Module 15.02 VR/Critique: Renaissance Perspective Gallery",
+     "label": "Delivery of the Keys",
+     "bytes": 362439
+    },
+    {
+     "path": "Module 15 - Renaissance Perspective/Module 15.02 VRCritique Renaissance Pers/03 - The School of Athens.pdf",
+     "thumb": "thumbs/Module 15 - Renaissance Perspective/Module 15.02 VRCritique Renaissance Pers/03 - The School of Athens.jpg",
+     "activity": "Module 15.02 VR/Critique: Renaissance Perspective Gallery",
+     "label": "The School of Athens",
+     "bytes": 413972
+    }
+   ]
+  },
+  {
+   "page": "unit-16-lesson.html",
+   "heading": "Module 16",
+   "title": "2-D Studio Art — Module 16: Mixed Media and Blackout Poetry",
+   "folder": "Module 16 - Mixed Media and Blackout Poetry",
+   "combined": {
+    "path": "Module 16 - Mixed Media and Blackout Poetry/Module 16 - all cards.pdf",
+    "bytes": 1659445
+   },
+   "files": [
+    {
+     "path": "Module 16 - Mixed Media and Blackout Poetry/2-D Studio Art Module 16 Mixed Media and/01 - The Tyger.pdf",
+     "thumb": "thumbs/Module 16 - Mixed Media and Blackout Poetry/2-D Studio Art Module 16 Mixed Media and/01 - The Tyger.jpg",
+     "activity": "2-D Studio Art — Module 16: Mixed Media and Blackout Poetry",
+     "label": "The Tyger",
+     "bytes": 358045
+    },
+    {
+     "path": "Module 16 - Mixed Media and Blackout Poetry/Module 16.02 VRCritique Text-Art Gallery/01 - The Lamb.pdf",
+     "thumb": "thumbs/Module 16 - Mixed Media and Blackout Poetry/Module 16.02 VRCritique Text-Art Gallery/01 - The Lamb.jpg",
+     "activity": "Module 16.02 VR/Critique: Text-Art Gallery Critique",
+     "label": "The Lamb",
+     "bytes": 268932
+    },
+    {
+     "path": "Module 16 - Mixed Media and Blackout Poetry/Module 16.02 VRCritique Text-Art Gallery/02 - The Blossom.pdf",
+     "thumb": "thumbs/Module 16 - Mixed Media and Blackout Poetry/Module 16.02 VRCritique Text-Art Gallery/02 - The Blossom.jpg",
+     "activity": "Module 16.02 VR/Critique: Text-Art Gallery Critique",
+     "label": "The Blossom",
+     "bytes": 435872
+    },
+    {
+     "path": "Module 16 - Mixed Media and Blackout Poetry/Module 16.02 VRCritique Text-Art Gallery/03 - The Little Black Boy.pdf",
+     "thumb": "thumbs/Module 16 - Mixed Media and Blackout Poetry/Module 16.02 VRCritique Text-Art Gallery/03 - The Little Black Boy.jpg",
+     "activity": "Module 16.02 VR/Critique: Text-Art Gallery Critique",
+     "label": "The Little Black Boy",
+     "bytes": 334985
+    },
+    {
+     "path": "Module 16 - Mixed Media and Blackout Poetry/Module 16.02 VRCritique Text-Art Gallery/04 - The Little Black Boy.pdf",
+     "thumb": "thumbs/Module 16 - Mixed Media and Blackout Poetry/Module 16.02 VRCritique Text-Art Gallery/04 - The Little Black Boy.jpg",
+     "activity": "Module 16.02 VR/Critique: Text-Art Gallery Critique",
+     "label": "The Little Black Boy",
+     "bytes": 328130
     }
    ]
   }

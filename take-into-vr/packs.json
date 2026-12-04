@@ -1,6 +1,6 @@
 {
  "module": "2-D Studio Art 1",
- "note": "Module 10 only. Every artwork the module shows: the lesson page's Artstor works, and the public-domain works pictured only in the Module 10.02 VR/Critique item. The owl logo is left out.",
+ "note": "Every Artstor and public-domain artwork the course shows, by module. Logos, diagrams, NASA photos and CC-licensed photos are left out.",
  "look": {
   "accent": "#0E1C42",
   "paper": "#F6F7FA",
@@ -9,6 +9,509 @@
   "font": "'Segoe UI', Arial, sans-serif"
  },
  "lessons": [
+  {
+   "page": "unit-01-lesson.html",
+   "heading": "Unit 1",
+   "title": "2-D Studio Art — Unit 1: The Elements of Art",
+   "folder": "Unit 01 - The Elements of Art",
+   "activities": [
+    {
+     "name": "2-D Studio Art — Unit 1: The Elements of Art",
+     "folder": "2-D Studio Art Unit 1 The Elements of Ar",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-vangogh-bedroom.jpg",
+       "label": "The Bedroom",
+       "caption": "Vincent van Gogh (Dutch, 1853–1890), The Bedroom, 1889. Oil on canvas. Art Institute of Chicago, Helen Birch Bartlett Memorial Collection. Public domain. Source: artic.edu/artworks/28560"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "unit-02-lesson.html",
+   "heading": "Unit 2",
+   "title": "2-D Studio Art — Unit 2: Prehistoric Cave Art and the Power of Line",
+   "folder": "Unit 02 - Prehistoric Cave Art & the Power of Line",
+   "activities": [
+    {
+     "name": "2-D Studio Art — Unit 2: Prehistoric Cave Art and the Power of Line",
+     "folder": "2-D Studio Art Unit 2 Prehistoric Cave A",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "Altamira,%20bison.jpg",
+       "label": "Bison",
+       "caption": "Bison, polychrome painting on the cave ceiling, Cave of Altamira, Cantabria, Spain. Upper Paleolithic (c. 36,000 to 15,000 BCE). Public domain. Source: Wikimedia Commons (File:Altamira, bison.jpg)."
+      }
+     ]
+    },
+    {
+     "name": "More works to study",
+     "folder": "More works to study",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-lascaux-caves-axial-gallery-chinese-horse.jpg",
+       "label": "Lascaux Caves (Axial Gallery): Chinese Horse",
+       "caption": "Lascaux Caves (Axial Gallery): Chinese Horse, ca. 15,000-13,000 B.C.E.. Paint on limestone.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-altamira-caves-bison.jpg",
+       "label": "Altamira Caves: Bison",
+       "caption": "Altamira Caves: Bison, c. 15,000-10,000 BCE. Yellow, red and brown ochre and charcoal.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-cosquer-cave-horse-engraved-on-the-wall.jpg",
+       "label": "Cosquer Cave: Horse Engraved on the Wall",
+       "caption": "Cosquer Cave: Horse Engraved on the Wall.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-chauvet-reindeer-with-stiff-legs-detail.jpg",
+       "label": "Chauvet: Reindeer with Stiff Legs (detail)",
+       "caption": "Chauvet: Reindeer with Stiff Legs (detail).",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-altamira-cave-bison.jpg",
+       "label": "Altamira Cave: Bison",
+       "caption": "Altamira Cave: Bison, c. 15,000-10,000 BCE.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-las-cuevas-de-altamira-polychrome-chamber-running-deer.jpg",
+       "label": "Las Cuevas de Altamira, Polychrome Chamber: Running Deer",
+       "caption": "Las Cuevas de Altamira, Polychrome Chamber: Running Deer, average date 14,450 BP.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-lascaux-axial-gallery-right-wall-ibex-and-small-horses.jpg",
+       "label": "Lascaux: Axial Gallery (right wall), Ibex and Small Horses",
+       "caption": "Lascaux: Axial Gallery (right wall), Ibex and Small Horses.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-lascaux-caves-bison-molting.jpg",
+       "label": "Lascaux Caves: Bison Molting",
+       "caption": "Lascaux Caves: Bison Molting, ca. 15,000-13,000 B.C.E..",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-lascaux-wall-with-bull-detail.jpg",
+       "label": "Lascaux: Wall with Bull (detail)",
+       "caption": "Lascaux: Wall with Bull (detail). Painting.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "American_bison_bison.jpg",
+       "label": "Contour Line A line that traces the edge of a form. It says where the object stops and the air begins. The backbone of this unit. Photo: Ryan Hagerty",
+       "caption": "Contour Line A line that traces the edge of a form. It says where the object stops and the air begins. The backbone of this unit. Photo: Ryan Hagerty, U.S. Fish and Wildlife Service. Public domain."
+      },
+      {
+       "type": "picture",
+       "img": "The_Horse_in_Motion_high_res.jpg",
+       "label": "The Horse in Motion",
+       "caption": "Gesture Line Fast, loose, energetic marks that capture motion and the feel of a pose before any detail. Photo: Eadweard Muybridge, The Horse in Motion, 1878. Library of Congress. Public domain."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "unit-03-lesson.html",
+   "heading": "Unit 3",
+   "title": "2-D Studio Art — Unit 3: Islamic Art — Pattern, Balance & Symmetry",
+   "folder": "Unit 03 - Islamic Art Pattern, Balance & Symmetry",
+   "activities": [
+    {
+     "name": "2-D Studio Art — Unit 3: Islamic Art — Pattern, Balance & Symmetry",
+     "folder": "2-D Studio Art Unit 3 Islamic Art Patter",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "DP212534.jpg",
+       "label": "Tile with 'Saz' Leaf Design",
+       "caption": "Tile with 'Saz' Leaf Design. Ottoman period, Iznik, Turkey, ca. 1545 to 55. Stonepaste, polychrome painted under transparent glaze. The Metropolitan Museum of Art, Gift of Richard Ettinghausen, 1978. Public domain (CC0). Source: metmuseum.org/art/collection/search/452854"
+      }
+     ]
+    },
+    {
+     "name": "More works to study",
+     "folder": "More works to study",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-iran-prayer-niche-mihrab.jpg",
+       "label": "Prayer Niche (Mihrab)",
+       "caption": "Iran, Isfahan, in the style of the Safavid period, Prayer Niche (Mihrab), c. 1500s or mid-1900s. Ceramic mosaic.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-ceramic-tiles-mosaic.jpg",
+       "label": "Ceramic Tiles, Mosaic",
+       "caption": "Ceramic Tiles, Mosaic.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-imamzadeh-darb-i-islam-ceramic-tiles.jpg",
+       "label": "Imamzadeh Darb-i Islam: Ceramic Tiles",
+       "caption": "Imamzadeh Darb-i Islam: Ceramic Tiles. Ceramic tiles/mosaic/pottery.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-rabat-mosque-ceramic-tiles.jpg",
+       "label": "Rabat Mosque: Ceramic Tiles",
+       "caption": "Rabat Mosque: Ceramic Tiles. Ceramic tiles/mosaic/pottery.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-ceramic-tiles-mosaic-b.jpg",
+       "label": "Ceramic Tiles, Mosaic",
+       "caption": "Ceramic Tiles, Mosaic.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-bukhara-madrasas-ceramic-tiles.jpg",
+       "label": "Bukhara Madrasas: Ceramic Tiles",
+       "caption": "Bukhara Madrasas: Ceramic Tiles. Ceramic tiles/mosaic/pottery.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    },
+    {
+     "name": "The hidden grid: where the stars come from",
+     "folder": "The hidden grid where the stars come fro",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "Arabesques%20alhambra.jpg",
+       "label": "Geometric and arabesque wall ornament",
+       "caption": "Geometric and arabesque wall ornament, Nasrid period (14th century), Patio de los Arrayanes (Court of the Myrtles), the Alhambra, Granada, Spain. Photograph by Jebulon, 2010, released by the photographer into the public domain. Source: Wikimedia Commons"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "unit-04-lesson.html",
+   "heading": "Unit 4",
+   "title": "2-D Studio Art — Unit 4: Leonardo da Vinci and the Power of Value",
+   "folder": "Unit 04 - Leonardo da Vinci and the Power of Value",
+   "activities": [
+    {
+     "name": "2-D Studio Art — Unit 4: Leonardo da Vinci and the Power of Value",
+     "folder": "2-D Studio Art Unit 4 Leonardo da Vinci",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "Paisagem%20do%20Arno%20-%20Leonardo%20da%20Vinci.jpg",
+       "label": "Landscape drawing of the Arno Valley",
+       "caption": "Leonardo da Vinci (Italian, 1452 to 1519), Landscape drawing of the Arno Valley (also called Landscape for Santa Maria della Neve), dated 5 August 1473. Pen and ink. Gallerie degli Uffizi, Florence. Public domain. Source: Wikimedia Commons"
+      }
+     ]
+    },
+    {
+     "name": "More works to study",
+     "folder": "More works to study",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-leonardo-da-vinci-last-supper-study-for-the-head-of-james-ma.jpg",
+       "label": "Last Supper: Study for the Head of James Major",
+       "caption": "Leonardo da Vinci, Last Supper: Study for the Head of James Major, c.1495. Red chalk on paper.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-leonardo-da-vinci-head-of-saint-anne.jpg",
+       "label": "Head of Saint Anne",
+       "caption": "Leonardo da Vinci, Head of Saint Anne, c. 1510-1513.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-leonardo-da-vinci-study-for-the-heads-of-two-warriors-for-th.jpg",
+       "label": "Study for the Heads of Two Warriors for \"The Battle of Anghiari\"",
+       "caption": "Leonardo da Vinci, Study for the Heads of Two Warriors for \"The Battle of Anghiari\", c. 1504. Facsimile.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-leonardo-da-vinci-study-of-a-left-arm.jpg",
+       "label": "Study of a Left Arm",
+       "caption": "Leonardo da Vinci, Study of a Left Arm.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-copy-after-leonardo-da-vinci-laughing-man-with-bushy-hair-in.jpg",
+       "label": "Laughing Man with Bushy Hair in Bust-Length Profile",
+       "caption": "Copy after Leonardo da Vinci, Laughing Man with Bushy Hair in Bust-Length Profile, original: c. 1495-1508. Pen and ink.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-engraving-copper-emblem-viii.jpg",
+       "label": "Engraving (copper), Emblem VIII",
+       "caption": "Engraving (copper), Emblem VIII, 1618. Graphics.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    },
+    {
+     "name": "Chiaroscuro: modeling form with light and dark",
+     "folder": "Chiaroscuro modeling form with light and",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-davinci-head-study.jpg",
+       "label": "Study of a head",
+       "caption": "Study of a head, Leonardo da Vinci (Italian, 1452 to 1519), black chalk, c. 1510. Public domain."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "unit-06-lesson.html",
+   "heading": "Unit 6",
+   "title": "2-D Studio Art — Unit 6: Henri Matisse and the Art of Shape",
+   "folder": "Unit 06 - Henri Matisse and the Art of Shape",
+   "activities": [
+    {
+     "name": "2-D Studio Art — Unit 6: Henri Matisse and the Art of Shape",
+     "folder": "2-D Studio Art Unit 6 Henri Matisse and",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-henri-matisse-memory-of-oceania.jpg",
+       "label": "Memory of Oceania",
+       "caption": "Henri Matisse (French, 1869 to 1954), Memory of Oceania (Souvenir d'Océanie), Nice-Cimiez, Hôtel Régina, summer 1952 to early 1953. Gouache on paper, cut and pasted, and charcoal on paper, mounted on canvas. 112 x 112 7/8 in. (284.4 x 286.4 cm). The Museum of Modern Art, New York, Mrs. Simon Guggenheim Fund.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license. Collection record: moma.org/collection/works/79187"
+      }
+     ]
+    },
+    {
+     "name": "More works to study",
+     "folder": "More works to study",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-henri-matisse-the-swimming-pool-panel-h-one-of-four.jpg",
+       "label": "The Swimming Pool: panel (h), one of four",
+       "caption": "Henri Matisse, The Swimming Pool: panel (h), one of four, late summer 1952. Nine-panel mural in two parts: gouache on paper, cut and pasted, on white painted paper mounted on burlap.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-henri-matisse-la-japonaise-woman-beside-the-water.jpg",
+       "label": "La Japonaise: Woman beside the Water",
+       "caption": "Henri Matisse, La Japonaise: Woman beside the Water, summer 1905. Oil and pencil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-henri-matisse-landscape-at-collioure.jpg",
+       "label": "Landscape at Collioure",
+       "caption": "Henri Matisse, Landscape at Collioure, summer 1905. Oil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "unit-07-lesson.html",
+   "heading": "Unit 7",
+   "title": "2-D Studio Art — Unit 7: Van Gogh and the Texture of Paint",
+   "folder": "Unit 07 - Van Gogh and the Texture of Paint",
+   "activities": [
+    {
+     "name": "More works to study",
+     "folder": "More works to study",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-vincent-van-gogh-wheatfield-with-crows.jpg",
+       "label": "Wheatfield with Crows",
+       "caption": "Vincent van Gogh, Wheatfield with Crows, 1890. Oil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-vincent-van-gogh-garden-of-the-asylum-in-saint-remy.jpg",
+       "label": "Garden of the Asylum in Saint-Remy",
+       "caption": "Vincent van Gogh, Garden of the Asylum in Saint-Remy, 1890.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-vincent-van-gogh-harvest.jpg",
+       "label": "Harvest",
+       "caption": "Vincent van Gogh, Harvest. Oil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-vangogh-sower.jpg",
+       "label": "The Sower",
+       "caption": "Actual texture. Vincent van Gogh (Dutch, 1853 to 1890), The Sower, Arles, June 1888. Oil on canvas. Kröller-Müller Museum, Otterlo. Public domain. The real, physical feel of a surface: the paint stands up off the canvas in thick ridges you could touch with a finger."
+      },
+      {
+       "type": "picture",
+       "img": "Vincent%20van%20Gogh.%20Caf%C3%A9%20Terrace%20at%20Night.%201888.%20Reed%20pen%20and%20ink%20over%20pencil%20on%20laid%20paper%2C%20%2865.4%20x%2047.1%20cm%29.%20Dallas%20Museum%20of%20Art.jpg",
+       "label": "Café Terrace at Night",
+       "caption": "Implied texture. Vincent van Gogh, reed-pen and ink study for Café Terrace at Night, 1888. Dallas Museum of Art. Public domain. The paper is perfectly flat, yet the cobblestones, awning, and sky look rough and varied. The feel is an illusion built entirely from marks. Source: Wikimedia Commons"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "unit-08-lesson.html",
+   "heading": "Unit 8",
+   "title": "2-D Studio Art — Unit 8: Greek Sculpture and the Illusion of Form",
+   "folder": "Unit 08 - Greek Sculpture and the Illusion of Form",
+   "activities": [
+    {
+     "name": "2-D Studio Art — Unit 8: Greek Sculpture and the Illusion of Form",
+     "folder": "2-D Studio Art Unit 8 Greek Sculpture an",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "DP-23263-005.jpg",
+       "label": "Marble statue of a kouros (youth). Greek",
+       "caption": "Marble statue of a kouros (youth). Greek, Attic, ca. 590 to 580 BCE. Marble (Naxian). The Metropolitan Museum of Art, Fletcher Fund, 1932. Public domain (CC0). Source: metmuseum.org/art/collection/search/253370."
+      }
+     ]
+    },
+    {
+     "name": "More works to study",
+     "folder": "More works to study",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-greek-marble-statue-of-a-kouros-youth.jpg",
+       "label": "Marble Statue of a Kouros (Youth)",
+       "caption": "Greek, Attic, Marble Statue of a Kouros (Youth), ca. 590-580 BCE. Marble, Naxian.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-hagesandros-laocoon-and-his-sons.jpg",
+       "label": "Laocoon and His Sons",
+       "caption": "Hagesandros, Athenodoros, and Polydoros, Laocoon and His Sons, Circa 175-150 BCE. Marble.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-greek-head-of-a-kouros-youth.jpg",
+       "label": "Head of a Kouros (Youth)",
+       "caption": "Greek, Head of a Kouros (Youth), 6th century BCE. Marble.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-greek-tanagra-figurine-of-kore-standing.jpg",
+       "label": "Tanagra Figurine of Kore Standing",
+       "caption": "Greek, Attic, Tanagra Figurine of Kore Standing, Classical period, 5th century B.C.E.. Terracotta.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-greek-female-statuette-aphrodite.jpg",
+       "label": "Female Statuette, Aphrodite (?)",
+       "caption": "Greek, Female Statuette, Aphrodite (?), 1st century BCE.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "unit-09-lesson.html",
+   "heading": "Unit 9",
+   "title": "2-D Studio Art — Unit 9: Notan, The Space Between",
+   "folder": "Unit 09 - Notan The Space Between",
+   "activities": [
+    {
+     "name": "2-D Studio Art — Unit 9: Notan, The Space Between",
+     "folder": "2-D Studio Art Unit 9 Notan, The Space B",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "DP141063.jpg",
+       "label": "Under the Wave off Kanagawa (The Great Wave)",
+       "caption": "Katsushika Hokusai (Japanese, 1760 to 1849), Under the Wave off Kanagawa (The Great Wave), from Thirty-six Views of Mount Fuji, ca. 1830 to 32. Woodblock print; ink and color on paper. The Metropolitan Museum of Art, Rogers Fund, 1914. Public domain (CC0). Source: metmuseum.org/art/collection/search/36491"
+      }
+     ]
+    },
+    {
+     "name": "More works to study",
+     "folder": "More works to study",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-japanese-furoshiki.jpg",
+       "label": "Furoshiki",
+       "caption": "Japanese, Furoshiki, 19th century. Asa, hemp, and ramie cloth with indigo dye (paste resist, tsutsugaki).",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-japanese-cloth.jpg",
+       "label": "Cloth",
+       "caption": "Japanese, Cloth. Cotton fibre, dye.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-marion-a-epting-ying-yang.jpg",
+       "label": "Ying Yang",
+       "caption": "Marion A. Epting, Ying Yang, 1971. Etching and aquatint on paper.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-bruno-barbey-hong-kong-ying-yang-restaurant.jpg",
+       "label": "Hong Kong, Ying Yang Restaurant",
+       "caption": "Bruno Barbey, Hong Kong, Ying Yang Restaurant, 2008.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    },
+    {
+     "name": "Notan is not only for paper: pattern in Japanese textiles",
+     "folder": "Notan is not only for paper pattern in J",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "2001_428_50_F.JPG",
+       "label": "Kosode (robe). Japan",
+       "caption": "Kosode (robe). Japan, Edo period (1615 to 1868). Silk, yuzen-dyed and hand-painted. The Metropolitan Museum of Art, accession 2001.428.50. Public domain (CC0). Source: metmuseum.org/art/collection/search/61845."
+      }
+     ]
+    }
+   ]
+  },
   {
    "page": "unit-10-lesson.html",
    "heading": "Module 10",
@@ -126,6 +629,585 @@
        "artist": "James McNeill Whistler",
        "caption": "about 1875. Detroit Institute of Arts.",
        "credit": "Public domain."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "unit-11-lesson.html",
+   "heading": "Module 11",
+   "title": "2-D Studio Art — Module 11: The Color Wheel",
+   "folder": "Module 11 - The Color Wheel",
+   "activities": [
+    {
+     "name": "2-D Studio Art — Module 11: The Color Wheel",
+     "folder": "2-D Studio Art Module 11 The Color Wheel",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-seurat-grande-jatte.jpg",
+       "label": "A Sunday on La Grande Jatte — 1884",
+       "caption": "Georges Seurat (French, 1859 to 1891), A Sunday on La Grande Jatte — 1884, 1884 to 86. Oil on canvas. Art Institute of Chicago, Helen Birch Bartlett Memorial Collection. Public domain. Source: artic.edu/artworks/27992"
+      }
+     ]
+    },
+    {
+     "name": "More works to study",
+     "folder": "More works to study",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-vincent-van-gogh-fourteen-sunflowers.jpg",
+       "label": "Fourteen Sunflowers",
+       "caption": "Vincent van Gogh, Fourteen Sunflowers, 1888. Oil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-piet-mondrian-composition-no-ii-with-red-and-blue.jpg",
+       "label": "Composition No. II, with Red and Blue",
+       "caption": "Piet Mondrian, Composition No. II, with Red and Blue, 1929. Oil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-piet-mondrian-composition-with-yellow-blue-black-and-light-b.jpg",
+       "label": "Composition with Yellow, Blue, Black and Light Blue",
+       "caption": "Piet Mondrian, Composition with Yellow, Blue, Black and Light Blue, 1929. Oil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-claude-monet-railroad-bridge-argenteuil.jpg",
+       "label": "Railroad Bridge, Argenteuil",
+       "caption": "Claude Monet, Railroad Bridge, Argenteuil, 1874. Oil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-claude-monet-impression-sunrise.jpg",
+       "label": "Impression: Sunrise",
+       "caption": "Claude Monet, Impression: Sunrise, 1872. Oil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-claude-monet-water-lilies-and-japanese-bridge.jpg",
+       "label": "Water Lilies and Japanese Bridge",
+       "caption": "Claude Monet, Water Lilies and Japanese Bridge, 1899. Oil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-vincent-van-gogh-the-starry-night.jpg",
+       "label": "The Starry Night",
+       "caption": "Vincent van Gogh, The Starry Night, June 1889. Oil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    },
+    {
+     "name": "Color relationships",
+     "folder": "Color relationships",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-mondrian-primaries.jpg",
+       "label": "Piet Mondrian (Dutch",
+       "caption": "Piet Mondrian (Dutch, 1872 to 1944), composition in the three primary colors with black and white, 1921. Public domain. (Pure primary hues.)"
+      },
+      {
+       "type": "picture",
+       "img": "art-monet-waterlilies.jpg",
+       "label": "Water Lilies",
+       "caption": "Claude Monet (French, 1840 to 1926), Water Lilies, 1905. Public domain. (Analogous blues, greens, and violets.)"
+      }
+     ]
+    },
+    {
+     "name": "Module 11.02 VR/Critique: Color and Pointillism Gallery Critique",
+     "folder": "Module 11.02 VRCritique Color and Pointi",
+     "source": "take-into-vr/sources/module-11-02-vr-critique-color-and-pointillism-gallery-critique.html",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-signac-herblay.jpg",
+       "label": "View of the Seine at Herblay",
+       "caption": "Paul Signac, View of the Seine at Herblay, 1889. Museum of Fine Arts, Boston. Public domain. (A Pointillist harbor-and-river scene built from complementary color, orange against blue.)"
+      },
+      {
+       "type": "picture",
+       "img": "art-vangogh-cafe-terrace.jpg",
+       "label": "Terrace of a Cafe at Night (Place du Forum)",
+       "caption": "Vincent van Gogh, Terrace of a Cafe at Night (Place du Forum), 1888. Kroller-Muller Museum, Netherlands. Public domain. (Warm yellows and oranges set against a deep blue night sky.)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "unit-12-lesson.html",
+   "heading": "Module 12",
+   "title": "2-D Studio Art — Module 12: Aaron Douglas and the Harlem Renaissance",
+   "folder": "Module 12 - Aaron Douglas and the Harlem Renaissance",
+   "activities": [
+    {
+     "name": "2-D Studio Art — Module 12: Aaron Douglas and the Harlem Renaissance",
+     "folder": "2-D Studio Art Module 12 Aaron Douglas a",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-aaron-douglas-aspects-of-negro-life-from-slavery-to-reconstruction.jpg",
+       "label": "Aspects of Negro Life: From Slavery to Reconstruction",
+       "caption": "Aaron Douglas (American, 1899 to 1979), Aspects of Negro Life: From Slavery to Reconstruction, 1934. Oil on canvas. Schomburg Center for Research in Black Culture, The New York Public Library.",
+       "credit": "Image: From The New York Public Library, digitalcollections.nypl.org. Public domain in the United States."
+      }
+     ]
+    },
+    {
+     "name": "More works to study",
+     "folder": "More works to study",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-aaron-douglas-defiance.jpg",
+       "label": "Defiance",
+       "caption": "Aaron Douglas, Defiance, c. 1925.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-aaron-douglas-surrender.jpg",
+       "label": "Surrender",
+       "caption": "Aaron Douglas, Surrender, c. 1925.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-aaron-douglas-bravado.jpg",
+       "label": "Bravado",
+       "caption": "Aaron Douglas, Bravado, c. 1925.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-aaron-douglas-barcelona.jpg",
+       "label": "Barcelona",
+       "caption": "Aaron Douglas, Barcelona, 1956.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-aaron-douglas-haystacks.jpg",
+       "label": "Haystacks",
+       "caption": "Aaron Douglas, Haystacks.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-jacob-lawrence-confrontation-at-the-bridge.jpg",
+       "label": "Confrontation at the Bridge",
+       "caption": "Jacob Lawrence, Confrontation at the Bridge, 1976. Screen print.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-jacob-lawrence-going-to-work.jpg",
+       "label": "Going to Work",
+       "caption": "Jacob Lawrence, Going to Work, 1943. Gouache on paper.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-gwendolyn-knight-lawrence-mother-and-child-lullaby.jpg",
+       "label": "Mother and Child: Lullaby",
+       "caption": "Gwendolyn Knight Lawrence, Mother and Child: Lullaby. Lithograph.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    },
+    {
+     "name": "Silhouette and flat shape",
+     "folder": "Silhouette and flat shape",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-aaron-douglas-into-bondage.jpg",
+       "label": "Into Bondage",
+       "caption": "Aaron Douglas (American, 1899 to 1979), Into Bondage, 1936. Oil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    },
+    {
+     "name": "Module 12.02 VR/Critique: Harlem Renaissance Gallery Critique",
+     "folder": "Module 12.02 VRCritique Harlem Renaissan",
+     "source": "take-into-vr/sources/module-12-02-vr-critique-harlem-renaissance-gallery-critique.html",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-rousseau-sleeping-gypsy.jpg",
+       "label": "The Sleeping Gypsy",
+       "caption": "Henri Rousseau, The Sleeping Gypsy, 1897. Museum of Modern Art. Public domain. (A moonlit scene built from simplified, near-silhouette shapes and a glowing gradation of light across the sand and sky.)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "unit-13-lesson.html",
+   "heading": "Module 13",
+   "title": "2-D Studio Art — Module 13: Frida Kahlo and the Symbolic Self-Portrait",
+   "folder": "Module 13 - Frida Kahlo and the Symbolic Self-Portrait",
+   "activities": [
+    {
+     "name": "2-D Studio Art — Module 13: Frida Kahlo and the Symbolic Self-Portrait",
+     "folder": "2-D Studio Art Module 13 Frida Kahlo and",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-frida-kahlo-self-portrait-with-cropped-hair.jpg",
+       "label": "Self-Portrait with Cropped Hair",
+       "caption": "Frida Kahlo (Mexican, 1907 to 1954), Self-Portrait with Cropped Hair, 1940. Oil on canvas. The Museum of Modern Art, New York.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license. Collection record: moma.org/collection/works/78333"
+      }
+     ]
+    },
+    {
+     "name": "More works to study",
+     "folder": "More works to study",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-frida-kahlo-self-portrait-with-monkey.jpg",
+       "label": "Self-Portrait with Monkey",
+       "caption": "Frida Kahlo, Self-Portrait with Monkey, 1938. Oil on masonite.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-frida-kahlo-self-portrait-on-the-borderline-between-mexico-a.jpg",
+       "label": "Self-Portrait on the Borderline between Mexico and the United States",
+       "caption": "Frida Kahlo, Self-Portrait on the Borderline between Mexico and the United States, 1932. Oil on metal.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-frida-kahlo-self-portrait-with-loose-hair.jpg",
+       "label": "Self-Portrait with Loose Hair",
+       "caption": "Frida Kahlo, Self-Portrait with Loose Hair, 1947. Oil.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-frida-kahlo-the-accident.jpg",
+       "label": "The Accident",
+       "caption": "Frida Kahlo, The Accident, 1926. Pencil on paper.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-frida-kahlo-viva-la-vida-watermelons.jpg",
+       "label": "Viva la Vida, Watermelons",
+       "caption": "Frida Kahlo, Viva la Vida, Watermelons, 1954. Oil on masonite.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    },
+    {
+     "name": "Emphasis: building a focal point on the face",
+     "folder": "Emphasis building a focal point on the f",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-frida-kahlo-self-portrait-with-thorn-necklace-and-hummingbir.jpg",
+       "label": "Self-Portrait with Thorn Necklace and Hummingbird",
+       "caption": "Frida Kahlo (Mexican, 1907 to 1954), Self-Portrait with Thorn Necklace and Hummingbird, 1940. Oil on masonite.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    },
+    {
+     "name": "Module 13.02 VR/Critique: Self-Portrait + Mexican Modernism Gallery Critique",
+     "folder": "Module 13.02 VRCritique Self-Portrait +",
+     "source": "take-into-vr/sources/module-13-02-vr-critique-self-portrait-mexican-modernism-gallery-criti.html",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-vigee-le-brun-straw-hat.jpg",
+       "label": "Self-Portrait in a Straw Hat",
+       "caption": "Élisabeth Vigée Le Brun, Self-Portrait in a Straw Hat, after 1782, The National Gallery, London."
+      },
+      {
+       "type": "picture",
+       "img": "art-rembrandt-two-circles.jpg",
+       "label": "Self-Portrait with Two Circles",
+       "caption": "Rembrandt van Rijn, Self-Portrait with Two Circles, c. 1665 to 1669, Kenwood House (English Heritage), London."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "unit-14-lesson.html",
+   "heading": "Module 14",
+   "title": "2-D Studio Art — Module 14: Chuck Close and the Grid Method",
+   "folder": "Module 14 - Chuck Close and the Grid Method",
+   "activities": [
+    {
+     "name": "2-D Studio Art — Module 14: Chuck Close and the Grid Method",
+     "folder": "2-D Studio Art Module 14 Chuck Close and",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-chuck-close-big-self-portrait.jpg",
+       "label": "Big Self-Portrait",
+       "caption": "Chuck Close (American, 1940 to 2021), Big Self-Portrait, 1967 to 68. Acrylic on canvas. Walker Art Center, Minneapolis.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    },
+    {
+     "name": "More works to study",
+     "folder": "More works to study",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-chuck-close-alex-ii.jpg",
+       "label": "Alex II",
+       "caption": "Chuck Close, Alex II, 1989. Oil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-chuck-close-emma.jpg",
+       "label": "Emma",
+       "caption": "Chuck Close, Emma, 2000. Oil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-chuck-close-self-portrait.jpg",
+       "label": "Self-Portrait",
+       "caption": "Chuck Close, Self-Portrait, 1997. Oil on canvas.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-chuck-close-lucas-woodcut.jpg",
+       "label": "Lucas/Woodcut",
+       "caption": "Chuck Close, Lucas/Woodcut, 1993. Color woodcut with color stencil (pochoir).",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    },
+    {
+     "name": "The grid method",
+     "folder": "The grid method",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-chuck-close-phil.jpg",
+       "label": "Phil",
+       "caption": "Chuck Close (American, 1940 to 2021), Phil, 1980. Ink and pencil on paper.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    },
+    {
+     "name": "Module 14.02 VR/Critique: Photorealism and Grid Gallery Critique",
+     "folder": "Module 14.02 VRCritique Photorealism and",
+     "source": "take-into-vr/sources/module-14-02-vr-critique-photorealism-and-grid-gallery-critique.html",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-durer-reclining-woman.jpg",
+       "label": "After the Hunt",
+       "caption": "William Michael Harnett, After the Hunt, 1885, The Huntington Library, Art Museum, and Botanical Gardens. A trompe l'oeil still life built through exacting observation rather than a grid, but the same commitment to accuracy."
+      },
+      {
+       "type": "picture",
+       "img": "art-harnett-after-the-hunt.jpg",
+       "label": "After the Hunt",
+       "caption": "William Michael Harnett, After the Hunt, 1885, The Huntington Library, Art Museum, and Botanical Gardens. A trompe l'oeil still life built through exacting observation rather than a grid, but the same commitment to accuracy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "unit-15-lesson.html",
+   "heading": "Module 15",
+   "title": "2-D Studio Art — Module 15: Renaissance Perspective",
+   "folder": "Module 15 - Renaissance Perspective",
+   "activities": [
+    {
+     "name": "2-D Studio Art — Module 15: Renaissance Perspective",
+     "folder": "2-D Studio Art Module 15 Renaissance Per",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "Formerly%20Piero%20della%20Francesca%20-%20Ideal%20City%20-%20WGA17633%20-%20Galleria%20Nazionale%20delle%20Marche%20Urbino.jpg",
+       "label": "The Ideal City",
+       "caption": "The Ideal City, anonymous painter, Central Italy (formerly attributed to Piero della Francesca; also proposed: the architect Luciano Laurana, Francesco di Giorgio Martini, or Melozzo da Forlì), c. 1480 to 1490. Oil on panel, 67.7 x 239.4 cm. Galleria Nazionale delle Marche, Urbino, which itself lists the work as by an anonymous central Italian painter. Public domain. Source: Wikimedia Commons"
+      }
+     ]
+    },
+    {
+     "name": "More works to study",
+     "folder": "More works to study",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-central-italian-view-of-an-ideal-city.jpg",
+       "label": "View of an Ideal City",
+       "caption": "Central Italian, 15th century, View of an Ideal City, 1490-1500. Oil on panel.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-raphael-school-of-athens.jpg",
+       "label": "School of Athens",
+       "caption": "Raphael, School of Athens, circa 1510-1512. Fresco.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-anonymous-design-for-a-stage-set-depicting-a-perspectival-vi.jpg",
+       "label": "Design for a Stage Set Depicting a Perspectival View of an Ideal City",
+       "caption": "Anonymous, Italian, 16th century, Design for a Stage Set Depicting a Perspectival View of an Ideal City, ca. 1550-60. Engraving.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-giorgio-ghisi-the-school-of-athens.jpg",
+       "label": "The School of Athens",
+       "caption": "Giorgio Ghisi, after Raphael, The School of Athens, 1550.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-two-point-perspective.jpg",
+       "label": "Two-Point Perspective",
+       "caption": "Two-Point Perspective.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-leonardo-da-vinci-assembly-of-a-cannon-in-a-foundry-facsimil.jpg",
+       "label": "Assembly of a Cannon in a Foundry (facsimile)",
+       "caption": "Leonardo da Vinci, Assembly of a Cannon in a Foundry (facsimile), 1487-1490. Facsimile.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-leonardo-da-vinci-studies-of-architecture.jpg",
+       "label": "Studies of Architecture",
+       "caption": "Leonardo da Vinci, Studies of Architecture, 1481-1499. Pen and brown ink.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-thomas-joy-architect-first-town-house-boston.jpg",
+       "label": "First Town-House, Boston",
+       "caption": "Thomas Joy (architect), First Town-House, Boston, 1656, burned 1711..",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "art-giacomo-brogi-photographer-the-last-supper-by-leonardo-da-vi.jpg",
+       "label": "The \"Last Supper\" by Leonardo da Vinci, Milan",
+       "caption": "Giacomo Brogi (photographer), The \"Last Supper\" by Leonardo da Vinci, Milan, late 19th century. Albumen print.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    },
+    {
+     "name": "The horizon line and the vanishing point",
+     "folder": "The horizon line and the vanishing point",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-davinci-perspective.jpg",
+       "label": "Adoration of the Magi",
+       "caption": "Leonardo da Vinci (Italian, 1452 to 1519), perspective study of an architectural setting (for the Adoration of the Magi), c. 1481. Pen and ink over metalpoint and stylus, on paper. Gabinetto dei Disegni e delle Stampe, Gallerie degli Uffizi, Florence. Public domain. Leonardo ruled the floor tiles and the edges of the building as orthogonal lines that all run back to a single vanishing point near the center of the sheet, the same construction you are about to learn. Follow any row of tiles into the distance and your eye is carried straight to that point."
+      }
+     ]
+    },
+    {
+     "name": "Module 15.02 VR/Critique: Renaissance Perspective Gallery",
+     "folder": "Module 15.02 VRCritique Renaissance Pers",
+     "source": "take-into-vr/sources/module-15-02-vr-critique-renaissance-perspective-gallery.html",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-masaccio-holy-trinity.jpg",
+       "label": "Holy Trinity",
+       "caption": "Masaccio, Holy Trinity, c. 1427, fresco, Santa Maria Novella, Florence"
+      },
+      {
+       "type": "picture",
+       "img": "art-perugino-delivery-keys.jpg",
+       "label": "Delivery of the Keys",
+       "caption": "Pietro Perugino, Delivery of the Keys, 1481 to 1482, fresco, Sistine Chapel, Vatican City"
+      },
+      {
+       "type": "picture",
+       "img": "art-raphael-school-athens.jpg",
+       "label": "The School of Athens",
+       "caption": "Raphael, The School of Athens, 1509 to 1511, fresco, Apostolic Palace, Vatican Museums"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "unit-16-lesson.html",
+   "heading": "Module 16",
+   "title": "2-D Studio Art — Module 16: Mixed Media and Blackout Poetry",
+   "folder": "Module 16 - Mixed Media and Blackout Poetry",
+   "activities": [
+    {
+     "name": "2-D Studio Art — Module 16: Mixed Media and Blackout Poetry",
+     "folder": "2-D Studio Art Module 16 Mixed Media and",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "The_Tyger_BM_a_1794.jpg",
+       "label": "The Tyger",
+       "caption": "William Blake (English, 1757 to 1827), The Tyger, plate from Songs of Experience, Copy A, hand-colored relief etching, designed and first printed 1794. British Museum, London. Public domain. Source: Wikimedia Commons"
+      }
+     ]
+    },
+    {
+     "name": "Module 16.02 VR/Critique: Text-Art Gallery Critique",
+     "folder": "Module 16.02 VRCritique Text-Art Gallery",
+     "source": "take-into-vr/sources/module-16-02-vr-critique-text-art-gallery-critique.html",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art-blake-tyger.jpg",
+       "label": "The Lamb",
+       "caption": "William Blake, The Lamb, plate from Songs of Innocence, 1789 (copies at the Metropolitan Museum of Art and the British Museum)"
+      },
+      {
+       "type": "picture",
+       "img": "art-blake-lamb.jpg",
+       "label": "The Blossom",
+       "caption": "William Blake, The Blossom, plate from Songs of Innocence and of Experience, 1789 to 1794"
+      },
+      {
+       "type": "picture",
+       "img": "art-blake-blossom.jpg",
+       "label": "The Little Black Boy",
+       "caption": "William Blake, The Little Black Boy, plate from Songs of Innocence and of Experience, 1789"
+      },
+      {
+       "type": "picture",
+       "img": "art-blake-little-black-boy.jpg",
+       "label": "The Little Black Boy",
+       "caption": "William Blake, The Little Black Boy, plate from Songs of Innocence and of Experience, 1789"
       }
      ]
     }

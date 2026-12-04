@@ -105,7 +105,8 @@ def esc(s):
 def norm(s):
     s = html.unescape(s)
     s = s.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"').replace("\\'", "'")
-    return re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"\s+", " ", s).strip()
+    return re.sub(r" ([,.;:)])", r"\1", s.replace("( ", "("))  # an inline tag leaves a space before punctuation
 
 
 def safe_name(s):
@@ -124,9 +125,18 @@ class Lesson:
         if not m:
             # a page that shows image files: a picture is named by its file, which the page must use
             self.assets, self.img, self.files = {}, None, set()
+            # "#n" names the n-th picture on the page (needed for pictures embedded as data)
+            self.order, self.where = [], {}
             for u in re.findall(r'<img\b[^>]*?\bsrc=["\']([^"\']+)["\']', raw, re.I):
-                self.files.add(u.split("?")[0].split("#")[0].rsplit("/", 1)[-1])
-            self.text = norm(re.sub(r"<[^>]+>", " ", raw)) + " " + norm(raw)
+                self.order.append(u)
+                self.files.add("#" + str(len(self.order)))
+                if u.startswith("data:"):
+                    continue
+                k = u.split("?")[0].split("#")[0].rsplit("/", 1)[-1]
+                self.files.add(k)
+                self.where.setdefault(k, u.split("?")[0].split("#")[0])
+            bare = re.sub(r'data:image/[\w+]+;base64,[A-Za-z0-9+/=]+', "", raw)
+            self.text = norm(re.sub(r"<[^>]+>", " ", bare)) + " " + norm(bare)
             self._data = {}
             return
         self.assets = json.loads(m.group(1))
@@ -144,10 +154,26 @@ class Lesson:
                 raise SystemExit(f"{self.path.name}: the page does not show a picture named {key}")
             if key not in self._data:
                 import base64
-                f = getattr(self, "imgdir", self.path.parent) / key
-                if not f.is_file():
+                from urllib.parse import unquote
+                if key.startswith("#"):
+                    u = self.order[int(key[1:]) - 1]
+                    self._data[key] = u if u.startswith("data:") else self.src(u.split("?")[0].split("#")[0].rsplit("/", 1)[-1])
+                    return self._data[key]
+                base, repo = getattr(self, "imgdir", self.path.parent), getattr(self, "repo", None)
+                u = self.where.get(key, key)
+                cands = [base / unquote(key)]
+                if not re.match(r"[a-z]+:", u):
+                    cands.append(base / unquote(u))
+                gh = re.match(r"https://optimaondemand\.github\.io/[^/]+/(.+)", u)
+                if repo and gh:
+                    cands.append(repo / unquote(gh.group(1)))
+                if repo:  # a picture saved for the pack (e.g. a museum image a kit item shows by URL)
+                    import hashlib
+                    cands.append(repo / "take-into-vr" / "sources" / "img" / (hashlib.sha1(key.encode()).hexdigest()[:16] + "." + (key.rsplit(".", 1)[-1].lower() if "." in key else "jpg")))
+                f = next((c for c in cands if c.is_file()), None)
+                if f is None:
                     raise SystemExit(f"{self.path.name}: picture file missing: {key}")
-                kind = {"jpg": "jpeg", "jpeg": "jpeg", "png": "png", "webp": "webp", "gif": "gif"}[key.rsplit(".", 1)[-1].lower()]
+                kind = {"jpg": "jpeg", "jpeg": "jpeg", "png": "png", "webp": "webp", "gif": "gif"}[f.name.rsplit(".", 1)[-1].lower()]
                 self._data[key] = f"data:image/{kind};base64," + base64.b64encode(f.read_bytes()).decode("ascii")
             return self._data[key]
         if key not in self.img:
@@ -218,8 +244,9 @@ async def main():
     problems, plan = [], []
 
     # 1. plan every card and run the verbatim gate before anything is rendered
+    repo = next((d for d in [mod, *mod.parents] if (d / ".git").exists()), mod)
     for les in spec["lessons"]:
-        L = Lesson(mod / les["page"])
+        L = Lesson(mod / les["page"]); L.repo = repo
         if not L.has(les["title"]):
             problems.append(f'{les["page"]}: lesson title not on the page: {les["title"]}')
         if les.get("folder"):
@@ -233,7 +260,7 @@ async def main():
             # an activity may draw on another item of the same module, saved beside packs.json
             A = L
             if act.get("source"):
-                A = Lesson(mod / act["source"]); A.imgdir = (mod / les["page"]).parent
+                A = Lesson(mod / act["source"]); A.imgdir = (mod / les["page"]).parent; A.repo = repo
                 if A.img is not None:
                     raise SystemExit(f'{act["source"]}: a source must show image files')
             where = act.get("source") or les["page"]
